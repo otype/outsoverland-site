@@ -59,7 +59,7 @@ Use the **extended** build, like the workflow does. A newer Hugo than the pinned
 
 All homepage copy lives in the front matter of `content/_index.md` (English) and `content/_index.de.md` (German). Nothing on the homepage is hardcoded in the templates: change the text there, not in `layouts/`.
 
-Interface strings (`Soon`, `Open`, the 404 text) are in `i18n/en.toml` and `i18n/de.toml`.
+Interface strings (the `soon` label, the 404 text and so on) are in `i18n/en.toml` and `i18n/de.toml`.
 
 ### Turning on a social channel
 
@@ -73,7 +73,7 @@ In `hugo.toml`, find the channel and fill it in:
   enabled = true                     # <- flip
 ```
 
-Until `enabled = true`, the card renders as a dashed "Soon" placeholder. Available `icon` values: `youtube`, `instagram`, `mail`. Instagram and email are on today, YouTube is still a placeholder.
+Until `enabled = true`, the channel shows the plain text `soon` instead of a link. The `icon` field currently has no effect: no template uses `layouts/_partials/icon.html`. Instagram and email are on today, YouTube is still a placeholder.
 
 ## 🌍 Languages
 
@@ -171,4 +171,4 @@ Then Settings → Pages → Custom domain → `outsoverland.com`, wait for the D
 
 **Fonts are self-hosted** (`static/fonts/`), not loaded from Google's CDN. German courts have found that embedding Google Fonts from Google's servers without consent breaches the GDPR, and the `.de` domain makes that a live risk. Keep it that way. Origins and fetch dates of the font files are in [`VENDORED_ASSETS.md`](VENDORED_ASSETS.md).
 
-**Embeds are the thing to watch.** YouTube and Instagram embeds set third-party cookies and would drag a consent banner and a longer privacy policy into this project. Linking out, as the channel cards do, does not.
+**Embeds are the thing to watch.** YouTube and Instagram embeds set third-party cookies and would drag a consent banner and a longer privacy policy into this project. Linking out, as the channel list does, does not.
