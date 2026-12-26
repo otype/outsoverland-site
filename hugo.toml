@@ -16,7 +16,7 @@ defaultContentLanguageInSubdir = false
   ogImage = "img/og.jpg"
 
 # Social channels. Set `enabled = true` and fill in `url` as each account
-# goes live; until then the card renders as "coming soon".
+# goes live; until then the card renders as plain "soon".
 [[params.social]]
   name = "YouTube"
   icon = "youtube"
